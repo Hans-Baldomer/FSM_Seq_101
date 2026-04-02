@@ -1,0 +1,80 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Logic Circuits/Logic_2/Verilog/L8_Counters/Counter_3771
+vclk_div
+!s110 1775119882
+!i10b 1
+!s100 0MK7_1KD1L`RiH>f6^T1;3
+Z0 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IGn1_z5<Nz4<iT86:e@NDb2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dC:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101
+w1775119879
+8C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v
+FC:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v
+!i122 21
+L0 15 23
+Z3 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z4 !s108 1775119882.000000
+!s107 C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/clk_div.v|
+!i113 1
+Z5 o-work work
+Z6 tCvgOpt 0
+vseq_101
+Z7 !s110 1775119883
+!i10b 1
+!s100 V61hFzNQ3=A=J9L5nIX<f3
+R0
+Idj5RoXf4FolD_b[k<>4TM0
+R1
+R2
+w1775119854
+8C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v
+FC:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v
+!i122 22
+L0 15 75
+R3
+r1
+!s85 0
+31
+R4
+!s107 C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/seq_101.v|
+!i113 1
+R5
+R6
+vtestbench
+R7
+!i10b 1
+!s100 GYja6ZfhNHVZ;BRR<:dUN2
+R0
+IE6oKO;8O9;PS>lmlZf>eL1
+R1
+R2
+w1775042060
+8C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v
+FC:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v
+!i122 23
+L0 2 30
+R3
+r1
+!s85 0
+31
+!s108 1775119883.000000
+!s107 C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/ACER/Desktop/FSM_Demo/FSM_Seq_101/testbench.v|
+!i113 1
+R5
+R6
