@@ -1,4 +1,45 @@
-# Compile of clk_div.v was successful.
 # Compile of seq_101.v was successful.
 # Compile of testbench.v was successful.
-# 3 compiles, 0 failed with no errors.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 09:29:54 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_101
+add wave -position end sim:/testbench/dut/*
+add wave -position end sim:/testbench/*
+run
+quit -sim
+# End time: 09:35:00 on Apr 14,2026, Elapsed time: 0:05:06
+# Errors: 0, Warnings: 4
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 09:38:44 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_101
+add wave -position end sim:/testbench/*
+run
+quit -sim
+# End time: 09:40:35 on Apr 14,2026, Elapsed time: 0:01:51
+# Errors: 0, Warnings: 2
+# Compile of seq_101.v was successful.
+# Compile of testbench.v failed with 1 errors.
+# 2 compiles, 1 failed with 1 error.
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+# Compile of seq_101.v was successful.
+# Compile of testbench.v was successful.
+# 2 compiles, 0 failed with no errors.
+vsim work.testbench
+# vsim work.testbench 
+# Start time: 09:44:04 on Apr 14,2026
+# Loading work.testbench
+# Loading work.seq_101
+add wave -position end sim:/testbench/*
+run
+# End time: 09:56:14 on Apr 14,2026, Elapsed time: 0:12:10
+# Errors: 0, Warnings: 4
